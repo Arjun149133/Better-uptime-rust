@@ -1,0 +1,6 @@
+.env
+/target
+target
+./target
+./api/.env
+./store/.env
